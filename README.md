@@ -4,7 +4,7 @@
 
 AI 生图擅长结构和质感，不擅长字母。这个仓库的做法是：**结构交给模型，文字交给像素。**
 
-![before / after](examples/before.png)
+![poster](poster.png)
 
 ---
 
